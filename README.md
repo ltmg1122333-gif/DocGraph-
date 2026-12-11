@@ -1,3 +1,4 @@
+# 文档知识图谱助手
 # DocGraph V4
 
 DocGraph V4 is a local-first desktop assistant for turning scattered documents into a searchable, explainable, measurable, and rollback-safe work knowledge map.
